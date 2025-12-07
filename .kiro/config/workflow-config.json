@@ -1,0 +1,10 @@
+{
+  "inputDirectory": "project-input",
+  "outputDirectory": "output",
+  "aiModel": "gpt-4",
+  "maxFileSize": 10485760,
+  "logLevel": "info",
+  "debounceMs": 2000,
+  "retryAttempts": 3,
+  "retryDelayMs": 1000
+}

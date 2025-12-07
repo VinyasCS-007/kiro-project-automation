@@ -1,0 +1,21 @@
+{
+  "name": "project-report-regenerator",
+  "description": "Automatically regenerates project reports when input files are added or modified",
+  "trigger": {
+    "type": "fileChange",
+    "patterns": [
+      "project-input/**/*.txt",
+      "project-input/**/*.md"
+    ],
+    "events": ["create", "modify"],
+    "debounceMs": 2000
+  },
+  "action": {
+    "type": "executeScript",
+    "script": "node dist/.kiro/scripts/generate-report.js",
+    "workingDirectory": ".",
+    "showOutput": true
+  },
+  "enabled": true,
+  "runOnStartup": false
+}

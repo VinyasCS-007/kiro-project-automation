@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+output/*.docx
+output/*.pdf
+output/*.pptx
+.DS_Store
